@@ -1,6 +1,4 @@
-# Splunk Add-on for Microsoft Azure
-
-This add-on collects data from Microsoft Azure including the following:
+The Splunk Add-on for Microsoft Azure collects data from Microsoft Azure including the following:
 
 Azure AD Data
 - Users - Azure AD user data
