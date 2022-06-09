@@ -39,5 +39,7 @@ The *Splunk Add-Ons* manual includes an [Installing add-ons](http://docs.splunk.
 For a walkthrough of the installation procedure, follow the link that matches your deployment scenario:
 
 [Single-instance Splunk Enterprise](http://docs.splunk.com/Documentation/AddOns/released/Overview/Singleserverinstall)
+
 [Distributed Splunk Enterprise](http://docs.splunk.com/Documentation/AddOns/released/Overview/Distributedinstall)
+
 [Splunk Cloud](http://docs.splunk.com/Documentation/AddOns/released/Overview/SplunkCloudinstall)
