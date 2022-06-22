@@ -1,3 +1,18 @@
+<table>
+    <tr>
+        <td>Version</td>
+        <td>4.0.0</td>
+    </tr>
+    <tr>
+        <td>Vendor Products</td>
+        <td>Microsoft Azure Active Directory Sign-ins, Audit, and Users, Microsoft Azure Consumption API, Microsoft Azure Virtual Machine, Disks, Network Watcher</td>
+    </tr>
+    <tr>
+        <td>Add-on has a web UI</td>
+        <td>Yes. This add-on contains views for configuration.</td>
+    </tr>
+</table>
+
 The Splunk Add-on for Microsoft Azure collects data from Microsoft Azure including the following:
 
 * Azure AD Data
