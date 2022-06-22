@@ -27,14 +27,3 @@ This table describes the compatibility of this add-on with Splunk distributed de
 |Search Head Clusters|Yes|Disable add-on visibility on search heads.<br />You can install this add-on on a search head cluster for all search-time functionality, but configure inputs on forwarders to avoid duplicate data collection.<br />Before you install this add-on to a cluster, make the following changes to the add-on package, remove the inputs.conf file.|
 |Indexer Clusters|Yes|Before you install this add-on to a cluster, make the following changes to the add-on package, remove the inputs.conf file.|
 |Deployment Server|No|Supported for deploying unconfigured add-on only. Using a deployment server to deploy the configured add-on to multiple forwarders acting as data collectors causes duplication of data.|
-
-# Installation walkthroughs
-The *Splunk Add-Ons* manual includes an [Installing add-ons](http://docs.splunk.com/Documentation/AddOns/released/Overview/Installingadd-ons) guide that helps you successfully install any Splunk-supported add-on to your Splunk platform.
-
-For a walkthrough of the installation procedure, follow the link that matches your deployment scenario:
-
-[Single-instance Splunk Enterprise](http://docs.splunk.com/Documentation/AddOns/released/Overview/Singleserverinstall)
-
-[Distributed Splunk Enterprise](http://docs.splunk.com/Documentation/AddOns/released/Overview/Distributedinstall)
-
-[Splunk Cloud](http://docs.splunk.com/Documentation/AddOns/released/Overview/SplunkCloudinstall)
