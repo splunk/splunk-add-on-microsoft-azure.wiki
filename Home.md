@@ -1,31 +1,21 @@
-<table>
-    <tr>
-        <td>Version</td>
-        <td>4.0.0</td>
-    </tr>
-    <tr>
-        <td>Vendor Products</td>
-        <td>Microsoft Azure Active Directory Sign-ins, Audit, and Users, Microsoft Azure Consumption API, Microsoft Azure Virtual Machine, Disks, Network Watcher</td>
-    </tr>
-    <tr>
-        <td>Add-on has a web UI</td>
-        <td>Yes. This add-on contains views for configuration.</td>
-    </tr>
-</table>
+# Splunk Add-on for Microsoft Azure
+
+## Version 4.0.0
 
 The Splunk Add-on for Microsoft Azure collects data from Microsoft Azure including the following:
 
 * Azure AD Data
-  - Users - Azure AD user data
-  - Interactive Sign-ins - Azure AD sign-ins including conditional access policies and MFA
+  - [Users](https://docs.microsoft.com/en-us/graph/api/user-list) - Azure AD user data
+  - [Interactive Sign-ins](https://docs.microsoft.com/en-us/graph/api/signin-list) - Azure AD sign-ins including conditional access policies and MFA
   - Directory audits - Azure AD directory changes including old and new values
   - Devices - Registered devices in Azure AD
   - Risk Detections
 * Metrics
-* *Estimated* billing and consumption
+* [*Estimated* billing and consumption](https://docs.microsoft.com/en-us/rest/api/consumption/usagedetails/list)
 * Inventory metadata
   - Resource Groups - Resource group configuration
-  - Virtual Machines - VM, Disk, Image, and Snapshot configurations
+  - Virtual Machines - [VM](https://docs.microsoft.com/en-us/rest/api/compute/virtualmachines), [Disk](https://docs.microsoft.com/en-us/rest/api/compute/disks/list), Image, and Snapshot configurations
+  - [Network Watcher](https://docs.microsoft.com/en-us/rest/api/network-watcher/network-watchers/get-topology)
   - Virtual Networks - VNET, NSG, and Public IP configurations
   - Managed Disks
   - Subscriptions - Subscription name, ID, and type
