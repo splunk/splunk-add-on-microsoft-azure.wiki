@@ -4,7 +4,7 @@
 * An Azure tenant for Azure Active Directory inputs
 * An active Azure Subscription for subscription-level inputs
 * For Azure Active Directory Sign-in data, an Azure Active Directory Premium P1 or P2 edition
-* An Azure Active Directory Application Registration (see below)
+* An [Azure Active Directory Application Registration](Create-an-Azure-AD-App-Registration)
 
 # Azure API Authentication
 Most inputs require an [Azure AD App Registration](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-how-applications-are-added) to authenticate to Azure. An Azure AD App Registration is similar to a username and password, except an Azure AD App Registration has a client ID and client secret.
