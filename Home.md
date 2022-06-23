@@ -12,7 +12,7 @@ The Splunk Add-on for Microsoft Azure collects data from Microsoft Azure includi
 * [*Estimated* billing and consumption](https://docs.microsoft.com/rest/api/consumption/usagedetails/list)
 * Inventory metadata
   - Resource Groups - Resource group configuration
-  - Virtual Machines - [VM](https://docs.microsoft.com/rest/api/compute/virtualmachines), [Disk](https://docs.microsoft.com/rest/api/compute/disks/list), Image, and [Snapshot](https://docs.microsoft.com/rest/api/compute/snapshots/list) configurations
+  - Virtual Machines - [VM](https://docs.microsoft.com/rest/api/compute/virtualmachines), [Disk](https://docs.microsoft.com/rest/api/compute/disks/list), [Image](https://docs.microsoft.com/rest/api/compute/images/list), and [Snapshot](https://docs.microsoft.com/rest/api/compute/snapshots/list) configurations
   - [Network Watcher](https://docs.microsoft.com/rest/api/network-watcher/network-watchers/get-topology)
   - Virtual Networks - VNET, NSG, and Public IP configurations
   - Managed Disks
