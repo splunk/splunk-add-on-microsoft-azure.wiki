@@ -1,7 +1,5 @@
 # Splunk Add-on for Microsoft Azure
 
-## Version 4.0.0
-
 The Splunk Add-on for Microsoft Azure collects data from Microsoft Azure including the following:
 
 * Azure AD Data
