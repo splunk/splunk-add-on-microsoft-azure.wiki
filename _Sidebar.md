@@ -4,3 +4,4 @@
   * [[Upgrade the Splunk Add-on for Microsoft Azure]]
 * [[Configuration]]
   * [[Create an Azure AD App Registration]]
+  * [[Configure Azure Active Directory inputs for the Splunk Add-on for Microsoft Azure]]
