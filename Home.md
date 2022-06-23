@@ -2,7 +2,7 @@
 
 ***
 
-**BREAKING CHANGE**: version 4.0.0 removed the deprecated event hub input. Use the [Splunk Add-on for Microsoft Cloud Services](https://splunkbase.splunk.com/app/3110/) to collect event hub data. Refer to the [CHANGELOG](CHANGELOG.md) for more detail.
+**BREAKING CHANGE**: version 4.0.0 removed the deprecated event hub input. Use the [Splunk Add-on for Microsoft Cloud Services](https://splunkbase.splunk.com/app/3110/) to collect event hub data. Refer to the [CHANGELOG](https://github.com/splunk/splunk-add-on-microsoft-azure/blob/main/CHANGELOG.md) for more detail.
 
 ***
 
