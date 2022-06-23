@@ -6,7 +6,7 @@ The Splunk Add-on for Microsoft Azure collects data from Microsoft Azure includi
   - [Users](https://docs.microsoft.com/en-us/graph/api/user-list) - Azure AD user data
   - [Interactive Sign-ins](https://docs.microsoft.com/en-us/graph/api/signin-list) - Azure AD sign-ins including conditional access policies and MFA
   - Directory audits - Azure AD directory changes including old and new values
-  - Devices - Registered devices in Azure AD
+  - [Devices](https://docs.microsoft.com/en-us/graph/api/device-list) - Registered devices in Azure AD
   - Risk Detections
 * Metrics
 * [*Estimated* billing and consumption](https://docs.microsoft.com/en-us/rest/api/consumption/usagedetails/list)
