@@ -3,17 +3,17 @@
 The Splunk Add-on for Microsoft Azure collects data from Microsoft Azure including the following:
 
 * Azure AD Data
-  - [Users](https://docs.microsoft.com/en-us/graph/api/user-list) - Azure AD user data
-  - [Interactive Sign-ins](https://docs.microsoft.com/en-us/graph/api/signin-list) - Azure AD sign-ins including conditional access policies and MFA
-  - [Directory audits](https://docs.microsoft.com/en-us/graph/api/directoryaudit-list) - Azure AD directory changes including old and new values
-  - [Devices](https://docs.microsoft.com/en-us/graph/api/device-list) - Registered devices in Azure AD
-  - [Risk Detections](https://docs.microsoft.com/en-us/graph/api/riskdetection-list)
+  - [Users](https://docs.microsoft.com/graph/api/user-list) - Azure AD user data
+  - [Interactive Sign-ins](https://docs.microsoft.com/graph/api/signin-list) - Azure AD sign-ins including conditional access policies and MFA
+  - [Directory audits](https://docs.microsoft.com/graph/api/directoryaudit-list) - Azure AD directory changes including old and new values
+  - [Devices](https://docs.microsoft.com/graph/api/device-list) - Registered devices in Azure AD
+  - [Risk Detections](https://docs.microsoft.com/graph/api/riskdetection-list)
 * Metrics
-* [*Estimated* billing and consumption](https://docs.microsoft.com/en-us/rest/api/consumption/usagedetails/list)
+* [*Estimated* billing and consumption](https://docs.microsoft.com/rest/api/consumption/usagedetails/list)
 * Inventory metadata
   - Resource Groups - Resource group configuration
-  - Virtual Machines - [VM](https://docs.microsoft.com/en-us/rest/api/compute/virtualmachines), [Disk](https://docs.microsoft.com/en-us/rest/api/compute/disks/list), Image, and Snapshot configurations
-  - [Network Watcher](https://docs.microsoft.com/en-us/rest/api/network-watcher/network-watchers/get-topology)
+  - Virtual Machines - [VM](https://docs.microsoft.com/rest/api/compute/virtualmachines), [Disk](https://docs.microsoft.com/rest/api/compute/disks/list), Image, and [Snapshot](https://docs.microsoft.com/rest/api/compute/snapshots/list) configurations
+  - [Network Watcher](https://docs.microsoft.com/rest/api/network-watcher/network-watchers/get-topology)
   - Virtual Networks - VNET, NSG, and Public IP configurations
   - Managed Disks
   - Subscriptions - Subscription name, ID, and type
