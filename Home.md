@@ -15,6 +15,7 @@ The Splunk Add-on for Microsoft Azure collects data from Microsoft Azure includi
   - [Directory audits](https://docs.microsoft.com/graph/api/directoryaudit-list) - Azure AD directory changes including old and new values
   - [Devices](https://docs.microsoft.com/graph/api/device-list) - Registered devices in Azure AD
   - [Risk Detections](https://docs.microsoft.com/graph/api/riskdetection-list)
+* Azure Log Analytics (KQL)
 * Metrics
 * [*Estimated* billing and consumption](https://docs.microsoft.com/rest/api/consumption/usagedetails/list)
 * Inventory metadata
