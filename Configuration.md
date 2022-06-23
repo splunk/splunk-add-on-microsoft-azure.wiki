@@ -1,7 +1,5 @@
-
-
-# Azure API Authentication
-Most inputs require an [Azure AD App Registration](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-how-applications-are-added) to authenticate to Azure. An Azure AD App Registration is similar to a username and password, except an Azure AD App Registration has a client ID and client secret.
+# Overview
+Most inputs require an Azure AD App Registration to authenticate to Azure. An Azure AD App Registration is similar to a username and password, except an Azure AD App Registration has a client ID and client secret.
 
 The Azure AD App Registration must be granted the necessary permissions in order to retrieve the necessary data. Most inputs only require Reader access to the subscription; however, some inputs will require additional API permissions.
 
