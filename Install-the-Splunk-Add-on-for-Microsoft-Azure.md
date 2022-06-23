@@ -1,7 +1,11 @@
 1. Get the Splunk Add-on for Microsoft Azure by downloading it from [Splunkbase](https://splunkbase.splunk.com/app/3757) or browsing to it using the app browser within Splunk Web.
 1. Determine where and how to install this add-on in your deployment, using the tables on this page.
 1. Perform any prerequisite steps before installing, if required and specified in the following tables.
-1. Complete your installation.
+
+# Prerequisites
+* An active Azure Subscription
+* For Azure Active Directory Sign-in data, an Azure Active Directory Premium P1 or P2 edition
+* An Azure Active Directory Application Registration
 
 # Distributed deployment
 Use the following tables to determine where and how to install this add-on in a distributed deployment of Splunk Enterprise or any deployment for which you are using forwarders to get your data in. Depending on your environment, your preferences, and the requirements of the add-on, you may need to install the add-on in multiple places.
