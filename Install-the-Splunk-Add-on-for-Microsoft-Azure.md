@@ -5,7 +5,7 @@
 # Prerequisites
 * An active Azure Subscription
 * For Azure Active Directory Sign-in data, an Azure Active Directory Premium P1 or P2 edition
-* An Azure Active Directory Application Registration
+* An [Azure Active Directory Application Registration](../Create-an-Azure-AD-App-Registration)
 
 # Distributed deployment
 Use the following tables to determine where and how to install this add-on in a distributed deployment of Splunk Enterprise or any deployment for which you are using forwarders to get your data in. Depending on your environment, your preferences, and the requirements of the add-on, you may need to install the add-on in multiple places.
