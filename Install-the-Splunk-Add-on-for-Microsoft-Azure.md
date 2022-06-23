@@ -2,8 +2,9 @@
 1. Determine where and how to install this add-on in your deployment, using the tables on this page.
 1. Perform any prerequisite steps before installing, if required and specified in the following tables.
 
-# Prerequisites
-* An active Azure Subscription
+## Prerequisites
+* An Azure tenant for Azure Active Directory inputs
+* An active Azure Subscription for subscription-level inputs
 * For Azure Active Directory Sign-in data, an Azure Active Directory Premium P1 or P2 edition
 * An [Azure Active Directory Application Registration](Create-an-Azure-AD-App-Registration)
 
