@@ -1,16 +1,7 @@
-# Basic Input Setup
 
-## Prerequisites
-* An Azure tenant for Azure Active Directory inputs
-* An active Azure Subscription for subscription-level inputs
-* For Azure Active Directory Sign-in data, an Azure Active Directory Premium P1 or P2 edition
-* An [Azure Active Directory Application Registration](Create-an-Azure-AD-App-Registration)
 
 # Azure API Authentication
 Most inputs require an [Azure AD App Registration](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-how-applications-are-added) to authenticate to Azure. An Azure AD App Registration is similar to a username and password, except an Azure AD App Registration has a client ID and client secret.
-
-
-Instructions for creating an Azure AD App Registration can be found here.
 
 The Azure AD App Registration must be granted the necessary permissions in order to retrieve the necessary data. Most inputs only require Reader access to the subscription; however, some inputs will require additional API permissions.
 
