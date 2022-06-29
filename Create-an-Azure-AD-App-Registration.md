@@ -2,7 +2,7 @@ In order to consume data from Microsoft Azure, some sort of authentication needs
 
 1. Login to the [Azure Portal](https://portal.azure.com/)
 1. Type <b>azure active directory</b> in the search bar and click the <b>Azure Active Directory</b> service.<br />
-<a href="" target="_blank">[[images/Search Azure AD.png|width=400px]]</a>
+<a href="https://raw.githubusercontent.com/wiki/splunk/splunk-add-on-microsoft-azure/images/Search%20Azure%20AD.png" target="_blank">[[images/Search Azure AD.png|width=400px]]</a>
 
 1. Select <b>App registrations</b>.
 [[images/Azure AD app registration.png]]
