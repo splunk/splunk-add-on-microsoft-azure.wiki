@@ -13,4 +13,4 @@ Walkthrough with screenshots: [Create an Azure AD App Registration](Create-an-Az
 
 ## Step 2 - Create Inputs to Retrieve Data
 
-The individual inputs will use the Azure AD App Registration details to authenticate and retrieve data.  Each input may require different permissions, and the minimum required permissions are noted in this [spreadsheet](http://bit.ly/Splunk_Azure_Permissions) as well as the input's documentation page.
+The individual inputs will use the Azure AD App Registration details to authenticate and retrieve data.  Each input may require different permissions, and the minimum required permissions are noted in this [spreadsheet](http://bit.ly/Splunk_Azure_Permissions) as well as on the input's documentation page.
