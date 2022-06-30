@@ -31,6 +31,8 @@ Configure your inputs using the configuration files on the Splunk platform insta
 
 # Azure Active Directory Interactive Sign-ins Input
 
+API used: https://docs.microsoft.com/en-us/graph/api/signin-list
+
 ## Sign-in Data Collected
 The [API that the Azure Active Directory Sign-in input uses](https://docs.microsoft.com/en-us/graph/api/signin-list) only returns sign-ins that are interactive in nature (where a username/password is passed as part of the auth token) and successful federation sign-ins.  To collect sign-in data like non-interactive sign-ins, service principal sign-ins, managed identity sing-ins, etc., [stream the Azure Active Directory data to an Event Hub](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/tutorial-azure-monitor-stream-logs-to-event-hub).  The [Splunk Add-on for Microsoft Cloud Services](https://splunkbase.splunk.com/app/3110/) or [Splunk Data Manager](https://docs.splunk.com/Documentation/DM/latest/User/About) can be used to retrieve Event Hub data.
 
@@ -52,6 +54,30 @@ Each attribute in the following table corresponds to a field in Splunk Web.
 | `index` | Index | The index in which to store Azure data. |
 
 > Verify that the value listed for `azure_app_account` matches the account entry in `ta_ms_aad_account.conf`.
+
+# Azure Active Directory Audit Input
+
+API used: https://docs.microsoft.com/en-us/graph/api/directoryaudit-list 
+
+## Azure Active Directory Audit Input Parameters
+Each attribute in the following table corresponds to a field in Splunk Web.
+
+| Attribute | Corresponding field in Splunk Web | Description |
+| -- | -- | -- |
+| [MS_AAD_audit://`input_stanza_name`] | Name | A friendly name for your input. |
+| `azure_app_account` | Azure Account | The Azure App account from which you want to gather data. |
+| `endpoint` | Endpoint | The Microsoft Graph endpoint used to retrieve data. Valid options are `v1.0` and `beta` |
+| `environment` | Environment | The Azure environment.  Valid options are `public` and `gov`.
+| `tenant_id` | Tenant ID | The Azure Active Directory Tenant ID (a.k.a. Directory ID)
+| `query_backoff_throttle` | Query Backoff Throttle | Advanced: number of seconds to subtract from the end date of the query. This helps accommodate near real-time events toward the end of a query that may arrive non sequentially.|
+| `query_window_size` | Query Limit (optional) | The maximum number of minutes used for the query range. This is useful for retrieving older data. Use this setting with caution. Specify '0' to disable. |
+| `audit_sourcetype` | Audit Sourcetype | The sourcetype to use for this input. |
+| `start_date` | Start Date | The add-on starts collecting data with a date later than this time. The format is **YYYY-mm-ddTHH:MM:SSZ** and the default is 7 days in the past. |
+| `interval` | Interval | The number of seconds to wait before the Splunk platform runs the command again.
+| `index` | Index | The index in which to store Azure data. |
+
+> Verify that the value listed for `azure_app_account` matches the account entry in `ta_ms_aad_account.conf`.
+
 
 ---
 # Azure Active Directory Input Notes
