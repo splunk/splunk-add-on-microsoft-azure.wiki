@@ -33,10 +33,10 @@ Configure your inputs using the configuration files on the Splunk platform insta
 
 API used: https://docs.microsoft.com/en-us/graph/api/signin-list
 
-## Sign-in Data Collected
+### Sign-in Data Collected
 The [API that the Azure Active Directory Sign-in input uses](https://docs.microsoft.com/en-us/graph/api/signin-list) only returns sign-ins that are interactive in nature (where a username/password is passed as part of the auth token) and successful federation sign-ins.  To collect sign-in data like non-interactive sign-ins, service principal sign-ins, managed identity sing-ins, etc., [stream the Azure Active Directory data to an Event Hub](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/tutorial-azure-monitor-stream-logs-to-event-hub).  The [Splunk Add-on for Microsoft Cloud Services](https://splunkbase.splunk.com/app/3110/) or [Splunk Data Manager](https://docs.splunk.com/Documentation/DM/latest/User/About) can be used to retrieve Event Hub data.
 
-## Azure Active Directory Interactive Sign-ins Input Parameters
+### Azure Active Directory Interactive Sign-ins Input Parameters
 Each attribute in the following table corresponds to a field in Splunk Web.
 
 | Attribute | Corresponding field in Splunk Web | Description |
@@ -59,7 +59,7 @@ Each attribute in the following table corresponds to a field in Splunk Web.
 
 API used: https://docs.microsoft.com/en-us/graph/api/directoryaudit-list 
 
-## Azure Active Directory Audit Input Parameters
+### Azure Active Directory Audit Input Parameters
 Each attribute in the following table corresponds to a field in Splunk Web.
 
 | Attribute | Corresponding field in Splunk Web | Description |
@@ -78,6 +78,47 @@ Each attribute in the following table corresponds to a field in Splunk Web.
 
 > Verify that the value listed for `azure_app_account` matches the account entry in `ta_ms_aad_account.conf`.
 
+# Azure Active Directory Users Input
+
+API used: https://docs.microsoft.com/en-us/graph/api/user-list
+
+### Azure Active Directory Users Input Parameters
+Each attribute in the following table corresponds to a field in Splunk Web.
+
+| Attribute | Corresponding field in Splunk Web | Description |
+| -- | -- | -- |
+| [MS_AAD_user://`input_stanza_name`] | Name | A friendly name for your input. |
+| `azure_app_account` | Azure Account | The Azure App account from which you want to gather data. |
+| `endpoint` | Endpoint | The Microsoft Graph endpoint used to retrieve data. Valid options are `v1.0` and `beta` |
+| `environment` | Environment | The Azure environment.  Valid options are `public` and `gov`.
+| `tenant_id` | Tenant ID | The Azure Active Directory Tenant ID (a.k.a. Directory ID)
+| `user_sourcetype` | User Sourcetype | The sourcetype to use for this input. |
+| `filter` | Query Parameters (optional) | [OData](https://docs.microsoft.com/en-us/graph/query-parameters) parameters. |
+| `interval` | Interval | The number of seconds to wait before the Splunk platform runs the command again.
+| `index` | Index | The index in which to store Azure data. |
+
+> Verify that the value listed for `azure_app_account` matches the account entry in `ta_ms_aad_account.conf`.
+
+# Azure Active Directory Groups Input
+
+API used: https://docs.microsoft.com/en-us/graph/api/group-list
+
+### Azure Active Directory Groups Input Parameters
+Each attribute in the following table corresponds to a field in Splunk Web.
+
+| Attribute | Corresponding field in Splunk Web | Description |
+| -- | -- | -- |
+| [MS_AAD_group://`input_stanza_name`] | Name | A friendly name for your input. |
+| `azure_app_account` | Azure Account | The Azure App account from which you want to gather data. |
+| `endpoint` | Endpoint | The Microsoft Graph endpoint used to retrieve data. Valid options are `v1.0` and `beta` |
+| `environment` | Environment | The Azure environment.  Valid options are `public` and `gov`.
+| `tenant_id` | Tenant ID | The Azure Active Directory Tenant ID (a.k.a. Directory ID)
+| `user_sourcetype` | User Sourcetype | The sourcetype to use for this input. |
+| `filter` | Query Parameters (optional) | [OData](https://docs.microsoft.com/en-us/graph/query-parameters) parameters. |
+| `interval` | Interval | The number of seconds to wait before the Splunk platform runs the command again.
+| `index` | Index | The index in which to store Azure data. |
+
+> Verify that the value listed for `azure_app_account` matches the account entry in `ta_ms_aad_account.conf`.
 
 ---
 # Azure Active Directory Input Notes
