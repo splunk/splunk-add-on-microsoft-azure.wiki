@@ -113,8 +113,28 @@ Each attribute in the following table corresponds to a field in Splunk Web.
 | `endpoint` | Endpoint | The Microsoft Graph endpoint used to retrieve data. Valid options are `v1.0` and `beta` |
 | `environment` | Environment | The Azure environment.  Valid options are `public` and `gov`.
 | `tenant_id` | Tenant ID | The Azure Active Directory Tenant ID (a.k.a. Directory ID)
-| `user_sourcetype` | User Sourcetype | The sourcetype to use for this input. |
+| `group_sourcetype` | Group Sourcetype | The sourcetype to use for this input. |
 | `filter` | Query Parameters (optional) | [OData](https://docs.microsoft.com/en-us/graph/query-parameters) parameters. |
+| `interval` | Interval | The number of seconds to wait before the Splunk platform runs the command again.
+| `index` | Index | The index in which to store Azure data. |
+
+> Verify that the value listed for `azure_app_account` matches the account entry in `ta_ms_aad_account.conf`.
+
+# Azure Active Directory Devices Input
+
+API used: https://docs.microsoft.com/en-us/graph/api/device-list
+
+### Azure Active Directory Devices Input Parameters
+Each attribute in the following table corresponds to a field in Splunk Web.
+
+| Attribute | Corresponding field in Splunk Web | Description |
+| -- | -- | -- |
+| [MS_AAD_device://`input_stanza_name`] | Name | A friendly name for your input. |
+| `azure_app_account` | Azure Account | The Azure App account from which you want to gather data. |
+| `endpoint` | Endpoint | The Microsoft Graph endpoint used to retrieve data. Valid options are `v1.0` and `beta` |
+| `environment` | Environment | The Azure environment.  Valid options are `public` and `gov`.
+| `tenant_id` | Tenant ID | The Azure Active Directory Tenant ID (a.k.a. Directory ID)
+| `device_sourcetype` | Device Sourcetype | The sourcetype to use for this input. |
 | `interval` | Interval | The number of seconds to wait before the Splunk platform runs the command again.
 | `index` | Index | The index in which to store Azure data. |
 
