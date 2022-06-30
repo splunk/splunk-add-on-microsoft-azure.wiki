@@ -1,5 +1,5 @@
 # Overview
-At a high level, the configuration consists of 2 steps.
+At a high level, the configuration consists of 3 steps.
 
 ## Step 1 - Create an Azure AD App Registration
 
@@ -11,6 +11,8 @@ After creating the Azure AD App Registration, enter the Client ID and Client Sec
 
 Walkthrough with screenshots: [Create an Azure AD App Registration](Create-an-Azure-AD-App-Registration)
 
-## Step 2 - Create Inputs to Retrieve Data
+## Step 2 - Connect to your Azure App Account with Splunk Add-on for Microsoft Azure
+
+## Step 3 - Create Inputs to Retrieve Data
 
 The individual inputs will use the Azure AD App Registration details to authenticate and retrieve data.  Each input may require different permissions, and the minimum required permissions are noted in this [spreadsheet](http://bit.ly/Splunk_Azure_Permissions) as well as on the input's documentation page.
