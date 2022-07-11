@@ -1,4 +1,4 @@
-[[Home]]
+## [[Home]]
 <details>
 <summary>Installation</summary>
 
@@ -28,8 +28,6 @@
 * [[Configure Azure Metrics inputs|Configure Azure Metrics inputs for the Splunk Add on for Microsoft Azure]]
 * [[Configure Security Center Alerts & Tasks inputs|Configure-Azure-Security-Center-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 
-<details>
-<summary>Reference</summary>
 
+## Reference
 * [[APIs used in the Splunk Add-on for Microsoft Azure]]
-</details>
