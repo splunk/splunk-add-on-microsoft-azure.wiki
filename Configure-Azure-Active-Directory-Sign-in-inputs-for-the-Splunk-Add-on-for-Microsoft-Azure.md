@@ -52,5 +52,3 @@ Each attribute in the following table corresponds to a field in Splunk Web.
 | `start_date` | Start Date | The add-on starts collecting data with a date later than this time. The format is **YYYY-mm-ddTHH:MM:SSZ** and the default is 24 hours in the past. |
 | `interval` | Interval | The number of seconds to wait before the Splunk platform runs the command again.
 | `index` | Index | The index in which to store Azure data. |
-
-> Verify that the value listed for `azure_app_account` matches the account entry in `ta_ms_aad_account.conf`.
