@@ -14,7 +14,7 @@
   [[Connect to your Azure Account with Splunk Add-on for Microsoft Azure]]
 
 <details>
-  <summary>[Configure Azure Active Directory Inputs][Configure-Azure-Active-Directory-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]</summary>
+  <summary>[Configure Azure Active Directory Inputs](Configure-Azure-Active-Directory-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure)</summary>
 
 * [[Configure Azure Active Directory Sign-in inputs for the Splunk Add-on for Microsoft Azure]]
 </details>
