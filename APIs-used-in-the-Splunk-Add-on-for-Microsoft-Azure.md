@@ -81,4 +81,21 @@ The following table lists the APIs that the Splunk Add-on for Microsoft Azure us
         <td>Public IP Address - List All</td>
         <td><a href="https://docs.microsoft.com/rest/api/virtualnetwork/public-ip-addresses/list-all">https://docs.microsoft.com/rest/api/virtualnetwork/public-ip-addresses/list-all</a></td>
     </tr>
+    <tr>
+        <td rowspan="4">Azure Compute</td>
+        <td>Virtual Machines - List All</td>
+        <td><a href="https://docs.microsoft.com/rest/api/compute/virtual-machines/list-all">hhttps://docs.microsoft.com/rest/api/compute/virtual-machines/list-all</a></td>
+    </tr>
+    <tr>
+        <td>Disks - List</td>
+        <td><a href="https://docs.microsoft.com/rest/api/compute/disks/list">https://docs.microsoft.com/rest/api/compute/disks/list</a></td>
+    </tr>
+    <tr>
+        <td>Images - List</td>
+        <td><a href="https://docs.microsoft.com/rest/api/compute/images/list">https://docs.microsoft.com/rest/api/compute/images/list</a></td>
+    </tr>
+    <tr>
+        <td>Snapshots - List</td>
+        <td><a href="https://docs.microsoft.com/rest/api/compute/snapshots/list">https://docs.microsoft.com/rest/api/compute/snapshots/listl</a></td>
+    </tr>
 </table>
