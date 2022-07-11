@@ -27,6 +27,7 @@
 
 * [[Configure Azure Metrics inputs|Configure Azure Metrics inputs for the Splunk Add on for Microsoft Azure]]
 * [[Configure Security Center Alerts & Tasks inputs|Configure-Azure-Security-Center-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
+* [[Configure Azure Subscriptions inputs|Configure-Azure-Subscriptions-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 
 
 ## Reference
