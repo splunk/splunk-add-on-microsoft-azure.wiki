@@ -9,7 +9,9 @@ The Splunk Add-on for Microsoft Azure includes the following Azure Active Direct
 * [[Identity Protection (Risky Detections & Risky Users)|Configure-Azure-Active-Directory-Identity-Protection-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 
 Refer to the side menu for configuration details.
+
 ---
+
 # Azure Active Directory Input Notes
 
 ## Throttling Guidance
