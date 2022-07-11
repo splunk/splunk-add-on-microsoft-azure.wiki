@@ -9,35 +9,35 @@ The following table lists the APIs that the Splunk Add-on for Microsoft Azure us
     <tr>
         <td>Azure Active Directory Interactive Sign-ins</td>
         <td>List Sign-ins</td>
-        <td><a href="//docs.microsoft.com/graph/api/signin-list" />https://docs.microsoft.com/graph/api/signin-list</a></td>
+        <td><a href="https://docs.microsoft.com/graph/api/signin-list">https://docs.microsoft.com/graph/api/signin-list</a></td>
     </tr>
     <tr>
         <td>Azure Active Directory Users</td>
         <td>List Users</td>
-        <td><a href="//docs.microsoft.com/graph/api/user-list" />https://docs.microsoft.com/graph/api/user-list</a></td>
+        <td><a href="https://docs.microsoft.com/graph/api/user-list">https://docs.microsoft.com/graph/api/user-list</a></td>
     </tr>
     <tr>
         <td>Azure Active Directory Grups</td>
         <td>List Groups</td>
-        <td><a href="//docs.microsoft.com/graph/api/group-list" />https://docs.microsoft.com/graph/api/group-list</a></td>
+        <td><a href="https://docs.microsoft.com/graph/api/group-list">https://docs.microsoft.com/graph/api/group-list</a></td>
     </tr>
     <tr>
         <td>Azure Active Directory Audit</td>
         <td>List Directory Audits</td>
-        <td><a href="//docs.microsoft.com/graph/api/directoryaudit-list" />https://docs.microsoft.com/graph/api/directoryaudit-list</a></td>
+        <td><a href="https://docs.microsoft.com/graph/api/directoryaudit-list">https://docs.microsoft.com/graph/api/directoryaudit-list</a></td>
     </tr>
     <tr>
         <td rowspan="2">Azure Active Directory Identity Protection</td>
         <td>List Risk Detections</td>
-        <td><a href="//docs.microsoft.com/graph/api/riskdetection-list" />https://docs.microsoft.com/graph/api/riskdetection-list</a></td>
+        <td><a href="https://docs.microsoft.com/graph/api/riskdetection-list">https://docs.microsoft.com/graph/api/riskdetection-list</a></td>
     </tr>
     <tr>
         <td>List Risky Users</td>
-        <td><a href="//docs.microsoft.com/graph/api/riskyuser-list" />https://docs.microsoft.com/graph/api/riskyuser-list</a></td>
+        <td><a href="https://docs.microsoft.com/graph/api/riskyuser-list">https://docs.microsoft.com/graph/api/riskyuser-list</a></td>
     </tr>
     <tr>
         <td>Azure Active Directory Devices</td>
         <td>List Devices</td>
-        <td><a href="//docs.microsoft.com/graph/api/device-list" />https://docs.microsoft.com/graph/api/device-list</a></td>
+        <td><a href="https://docs.microsoft.com/graph/api/device-list">https://docs.microsoft.com/graph/api/device-list</a></td>
     </tr>
 </table>
