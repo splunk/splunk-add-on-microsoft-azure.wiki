@@ -1,3 +1,14 @@
+# Azure Active Directory Inputs
+The Splunk Add-on for Microsoft Azure includes the following Azure Active Directory inputs:
+
+* Interactive Sign-ins
+* Directory Audit
+* Users
+* Group
+* Devices
+* Identity Protection (Risky Detections & Risky Users)
+
+Refer to the side menu for configuration details.
 ---
 # Azure Active Directory Input Notes
 
