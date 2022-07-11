@@ -6,7 +6,7 @@ The Splunk Add-on for Microsoft Azure includes the following Azure Active Direct
 * [[Users|Configure-Azure-Active-Directory-Users-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 * [[Groups|Configure-Azure-Active-Directory-Groups-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 * [[Devices|Configure-Azure-Active-Directory-Devices-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
-* Identity Protection (Risky Detections & Risky Users)
+* [[Identity Protection (Risky Detections & Risky Users)|Configure-Azure-Active-Directory-Identity-Protection-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 
 Refer to the side menu for configuration details.
 ---
