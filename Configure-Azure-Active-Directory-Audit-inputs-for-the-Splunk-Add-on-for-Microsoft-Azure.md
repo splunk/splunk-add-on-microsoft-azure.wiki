@@ -18,7 +18,7 @@ Configure your inputs using the configuration files on the Splunk platform insta
 1. Create or modify a file named `inputs.conf` under `$SPLUNK_HOME/etc/apps/TA-MS-AAD/local`.
 2. Add the following stanza:
 ```
-[MS_AAD_audit://`input_stanza_name`]
+[MS_AAD_audit://<input_stanza_name>]
 audit_sourcetype = <value>
 azure_app_account = <value>
 endpoint = <value>
