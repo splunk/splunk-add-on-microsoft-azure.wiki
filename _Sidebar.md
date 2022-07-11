@@ -17,3 +17,9 @@
 
 * [[Configure Azure Active Directory Sign in inputs for the Splunk Add on for Microsoft Azure]]
 </details>
+
+<details>
+<summary>Reference</summary>
+
+* [[APIs used in the Splunk Add-on for Microsoft Azure]]
+</details>
