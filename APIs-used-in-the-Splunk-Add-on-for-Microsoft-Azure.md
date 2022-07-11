@@ -4,7 +4,7 @@ The following table lists the APIs that the Splunk Add-on for Microsoft Azure us
     <tr>
         <td>Input Name</td>
         <td>Method</td>
-        <td>Description (Link to Microsoft site</a></td>
+        <td>Description (Link to Microsoft site)</td>
     </tr>
     <tr>
         <td>Azure Active Directory Interactive Sign-ins</td>
