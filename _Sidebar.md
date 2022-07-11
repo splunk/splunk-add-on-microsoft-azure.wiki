@@ -30,6 +30,7 @@
 * [[Configure Azure Subscriptions inputs|Configure-Azure-Subscriptions-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 * [[Configure Azure Resource Groups inputs|Configure-Azure-Resource-Groups-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 * [[Configure Azure Virtual Network inputs|Configure-Azure-Virtual-Network-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
+* [[Configure Azure Compute inputs|Configure-Azure-Compute-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 
 ## Reference
 * [[APIs used in the Splunk Add-on for Microsoft Azure]]
