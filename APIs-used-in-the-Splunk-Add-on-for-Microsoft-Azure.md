@@ -45,4 +45,13 @@ The following table lists the APIs that the Splunk Add-on for Microsoft Azure us
         <td>List Metrics</td>
         <td><a href="https://docs.microsoft.com/rest/api/monitor/metrics/list">https://docs.microsoft.com/rest/api/monitor/metrics/list</a></td>
     </tr>
+    <tr>
+        <td rowspan="2">Azure Security Center Alerts & Tasks</td>
+        <td>List Alerts</td>
+        <td><a href="https://docs.microsoft.com/rest/api/securitycenter/alerts/list">https://docs.microsoft.com/rest/api/securitycenter/alerts/list</a></td>
+    </tr>
+    <tr>
+        <td>List Tasks</td>
+        <td><a href="https://docs.microsoft.com/rest/api/securitycenter/tasks/list">https://docs.microsoft.com/rest/api/securitycenter/tasks/list</a></td>
+    </tr>
 </table>
