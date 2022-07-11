@@ -40,4 +40,9 @@ The following table lists the APIs that the Splunk Add-on for Microsoft Azure us
         <td>List Devices</td>
         <td><a href="https://docs.microsoft.com/graph/api/device-list">https://docs.microsoft.com/graph/api/device-list</a></td>
     </tr>
+    <tr>
+        <td>Azure Metrics</td>
+        <td>List Metrics</td>
+        <td><a href="https://docs.microsoft.com/rest/api/monitor/metrics/list">https://docs.microsoft.com/rest/api/monitor/metrics/list</a></td>
+    </tr>
 </table>
