@@ -25,6 +25,8 @@
 
 </details>
 
+* [[Configure Azure Metrics inputs|Configure Azure Metrics inputs for the Splunk Add on for Microsoft Azure]]
+
 <details>
 <summary>Reference</summary>
 
