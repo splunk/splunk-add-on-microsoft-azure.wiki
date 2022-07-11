@@ -16,5 +16,5 @@
 <details>
   <summary>Configure Azure Active Directory inputs for the Splunk Add-on for Microsoft Azure</summary>
 
-* Signins
+* [[Configure-Azure-Active-Directory-Sign-in-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 </details>
