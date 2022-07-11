@@ -64,4 +64,21 @@ The following table lists the APIs that the Splunk Add-on for Microsoft Azure us
         <td>List Resource Groups</td>
         <td><a href="https://docs.microsoft.com/rest/api/resources/resource-groups/list">https://docs.microsoft.com/rest/api/resources/resource-groups/list</a></td>
     </tr>
+    <tr>
+        <td rowspan="4">Azure Virtual Network</td>
+        <td>Virtual Network - List All</td>
+        <td><a href="https://docs.microsoft.com/rest/api/virtualnetwork/virtual-networks/list-all">https://docs.microsoft.com/rest/api/virtualnetwork/virtual-networks/list-all</a></td>
+    </tr>
+    <tr>
+        <td>Network Interface - List All</td>
+        <td><a href="https://docs.microsoft.com/rest/api/virtualnetwork/network-interfaces/list-all">https://docs.microsoft.com/rest/api/virtualnetwork/network-interfaces/list-all</a></td>
+    </tr>
+    <tr>
+        <td>Network Security Groups - List All</td>
+        <td><a href="https://docs.microsoft.com/rest/api/virtualnetwork/network-security-groups/list-all">https://docs.microsoft.com/rest/api/virtualnetwork/network-security-groups/list-all</a></td>
+    </tr>
+    <tr>
+        <td>Public IP Address - List All</td>
+        <td><a href="https://docs.microsoft.com/rest/api/virtualnetwork/public-ip-addresses/list-all">https://docs.microsoft.com/rest/api/virtualnetwork/public-ip-addresses/list-all</a></td>
+    </tr>
 </table>
