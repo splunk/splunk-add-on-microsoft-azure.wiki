@@ -20,6 +20,7 @@
 * [[Configure Azure Active Directory Users inputs|Configure Azure Active Directory Users inputs for the Splunk Add on for Microsoft Azure]]
 * [[Configure Azure Active Directory Groups inputs|Configure Azure Active Directory Groups inputs for the Splunk Add on for Microsoft Azure]]
 * [[Configure Azure Active Directory Audit inputs|Configure Azure Active Directory Audit inputs for the Splunk Add on for Microsoft Azure]]
+* [[Configure Azure Active Directory Identity Protection inputs|Configure Azure Active Directory Identity Protection inputs for the Splunk Add on for Microsoft Azure]]
 * [[Configure Azure Active Directory Devices inputs|Configure Azure Active Directory Devices inputs for the Splunk Add on for Microsoft Azure]]
 
 </details>
