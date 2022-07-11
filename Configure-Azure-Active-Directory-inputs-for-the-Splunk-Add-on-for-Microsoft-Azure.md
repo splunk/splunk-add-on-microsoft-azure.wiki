@@ -2,10 +2,10 @@
 The Splunk Add-on for Microsoft Azure includes the following Azure Active Directory inputs:
 
 * [[Interactive Sign-ins|Configure-Azure-Active-Directory-Sign-in-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
-* Directory Audit
-* Users
-* Group
-* Devices
+* [[Directory Audit|Configure-Azure-Active-Directory-Audit-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
+* [[Users|Configure-Azure-Active-Directory-Users-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
+* [[Groups|Configure-Azure-Active-Directory-Groups-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
+* [[Devices|Configure-Azure-Active-Directory-Devices-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 * Identity Protection (Risky Detections & Risky Users)
 
 Refer to the side menu for configuration details.
