@@ -27,6 +27,7 @@ interval = <value>
 query_days = <value>
 subscription_id = <value>
 tenant_id = <value>
+start_date = <value>
 ```
 3. Save and restart the Splunk platform.
 
