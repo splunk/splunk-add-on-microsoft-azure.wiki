@@ -16,20 +16,16 @@ The Splunk Add-on for Microsoft Azure collects data from Microsoft Azure includi
   - [[Devices|Configure-Azure-Active-Directory-Devices-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]] - Registered devices in Azure AD
   - [[Risk Detections|Configure-Azure-Active-Directory-Identity-Protection-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]] - Risky users and risk events
 * [[Azure Log Analytics (KQL)|Configure-Azure-KQL-Log-Analytics-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
-* Metrics
-* Estimated billing and consumption
+* [[Metrics|Configure-Azure-Metrics-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
+* [[Estimated billing and consumption|Configure-Azure-Billing-and-Consumption-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 * Inventory metadata
-  - Resource Groups - Resource group configuration
-  - Virtual Machines - [VM](https://docs.microsoft.com/rest/api/compute/virtualmachines), [Disk](https://docs.microsoft.com/rest/api/compute/disks/list), [Image](https://docs.microsoft.com/rest/api/compute/images/list), and [Snapshot](https://docs.microsoft.com/rest/api/compute/snapshots/list) configurations
-  - [Network Watcher](https://docs.microsoft.com/rest/api/network-watcher/network-watchers/get-topology)
-  - Virtual Networks - VNET, NSG, and Public IP configurations
-  - Managed Disks
-  - Subscriptions - Subscription name, ID, and type
-  - Topology - IaaS relationships
-* Azure Security Center
-  - Alerts
-  - Tasks
-* Azure Resource Graph
+  - [[Resource Groups|Configure-Azure-Resource-Groups-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]] - Resource group configuration
+  - [[Virtual Machines|Configure-Azure-Compute-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]] - VM, Disk, Image, and Snapshot configurations
+  - [[Virtual Networks|Configure-Azure-Virtual-Network-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]] - VNET, NSG, and Public IP configurations
+  - [[Subscriptions|Configure-Azure-Subscriptions-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]] - Subscription name, ID, and type
+  - [[Topology|Configure-Azure-Topology-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]] - IaaS relationships
+* [[Azure Security Center|Configure-Azure-Security-Center-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]] - Alerts and Tasks
+* [[Azure Resource Graph|Configure-Azure-Resource-Graph-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 
 This add-on contains the following alert actions:
 
