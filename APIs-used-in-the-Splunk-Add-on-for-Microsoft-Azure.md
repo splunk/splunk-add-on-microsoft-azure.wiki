@@ -103,4 +103,9 @@ The following table lists the APIs that the Splunk Add-on for Microsoft Azure us
         <td>Usage Details - List</td>
         <td><a href="https://docs.microsoft.com/rest/api/consumption/usagedetails/list">https://docs.microsoft.com/rest/api/consumption/usagedetails/list</a></td>
     </tr>
+    <tr>
+        <td>Azure Reservation Recommendation</td>
+        <td>Reservation Recommendations - List</td>
+        <td><a href="https://docs.microsoft.com/rest/api/consumption/reservation-recommendations/list">https://docs.microsoft.com/rest/api/consumption/reservation-recommendations/list</a></td>
+    </tr>
 </table>
