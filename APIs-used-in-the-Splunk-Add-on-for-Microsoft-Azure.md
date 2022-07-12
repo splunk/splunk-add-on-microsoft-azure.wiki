@@ -98,4 +98,9 @@ The following table lists the APIs that the Splunk Add-on for Microsoft Azure us
         <td>Snapshots - List</td>
         <td><a href="https://docs.microsoft.com/rest/api/compute/snapshots/list">https://docs.microsoft.com/rest/api/compute/snapshots/listl</a></td>
     </tr>
+    <tr>
+        <td>Azure Billing and Consumption</td>
+        <td>Usage Details - List</td>
+        <td><a href="https://docs.microsoft.com/rest/api/consumption/usagedetails/list">https://docs.microsoft.com/rest/api/consumption/usagedetails/list</a></td>
+    </tr>
 </table>
