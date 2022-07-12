@@ -15,9 +15,9 @@ The Splunk Add-on for Microsoft Azure collects data from Microsoft Azure includi
   - [[Directory audits|Configure-Azure-Active-Directory-Audit-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]] - Azure AD directory changes including old and new values
   - [[Devices|Configure-Azure-Active-Directory-Devices-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]] - Registered devices in Azure AD
   - [[Risk Detections|Configure-Azure-Active-Directory-Identity-Protection-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]] - Risky users and risk events
-* Azure Log Analytics (KQL)
+* [[Azure Log Analytics (KQL)|Configure-Azure-KQL-Log-Analytics-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 * Metrics
-* [*Estimated* billing and consumption](https://docs.microsoft.com/rest/api/consumption/usagedetails/list)
+* Estimated billing and consumption
 * Inventory metadata
   - Resource Groups - Resource group configuration
   - Virtual Machines - [VM](https://docs.microsoft.com/rest/api/compute/virtualmachines), [Disk](https://docs.microsoft.com/rest/api/compute/disks/list), [Image](https://docs.microsoft.com/rest/api/compute/images/list), and [Snapshot](https://docs.microsoft.com/rest/api/compute/snapshots/list) configurations
