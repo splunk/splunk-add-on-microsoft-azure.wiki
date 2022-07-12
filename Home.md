@@ -19,6 +19,7 @@ The Splunk Add-on for Microsoft Azure collects data from Microsoft Azure includi
 * [[Azure Log Analytics (KQL)|Configure-Azure-KQL-Log-Analytics-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 * [[Metrics|Configure-Azure-Metrics-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 * [[Estimated billing and consumption|Configure-Azure-Billing-and-Consumption-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
+  - [[VM Reservation Recommendations|Configure-Azure-Reservation-Recommendation-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 * Inventory metadata
   - [[Resource Groups|Configure-Azure-Resource-Groups-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]] - Resource group configuration
   - [[Virtual Machines|Configure-Azure-Compute-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]] - VM, Disk, Image, and Snapshot configurations
