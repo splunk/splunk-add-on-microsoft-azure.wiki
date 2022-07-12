@@ -28,6 +28,7 @@
 * [[Configure Azure Billing and Consumption inputs|Configure-Azure-Billing-and-Consumption-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 * [[Configure Azure Reservation Recommendation inputs|Configure-Azure-Reservation-Recommendation-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 * [[Configure Azure Resource Graph inputs|Configure-Azure-Resource-Graph-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
+* [[Configure Azure Topology inputs|Configure-Azure-Topology-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 
 ## Reference
 * [[APIs used in the Splunk Add-on for Microsoft Azure]]
