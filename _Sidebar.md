@@ -10,9 +10,7 @@
 ## Configuration
 * [[Create an Azure AD App Registration]]
 * [[Connect to your Azure Account with Splunk Add-on for Microsoft Azure]]
-
 ***
-
 * [[Configure Azure Active Directory inputs|Configure Azure Active Directory inputs for the Splunk Add-on for Microsoft Azure]]
   * [[Configure Azure Active Directory Sign in inputs|Configure Azure Active Directory Sign in inputs for the Splunk Add on for Microsoft Azure]]
   * [[Configure Azure Active Directory Users inputs|Configure Azure Active Directory Users inputs for the Splunk Add on for Microsoft Azure]]
@@ -29,6 +27,7 @@
 * [[Configure Azure KQL Log Analytics inputs|Configure-Azure-KQL-Log-Analytics-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 * [[Configure Azure Billing and Consumption inputs|Configure-Azure-Billing-and-Consumption-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 * [[Configure Azure Reservation Recommendation inputs|Configure-Azure-Reservation-Recommendation-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
+* [[Configure Azure Resource Graph inputs|Configure-Azure-Resource-Graph-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 
 ## Reference
 * [[APIs used in the Splunk Add-on for Microsoft Azure]]
