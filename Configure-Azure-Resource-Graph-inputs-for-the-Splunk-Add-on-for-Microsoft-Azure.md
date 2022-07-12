@@ -42,7 +42,7 @@ Each attribute in the following table corresponds to a field in Splunk Web.
 | `environment` | Environment | The Azure environment.  Valid options are `public` and `gov`. |
 | `tenant_id` | Tenant ID | The Azure Active Directory Tenant ID (a.k.a. Directory ID). |
 | `subscription_ids` | Subscription IDs | Comma separated list of subscription IDs against which to execute the query. |
-| `resource_graph_query` | Resource Graph Query | The resources query. <br /> Example: `project id, name, type, location, tags | limit 10` |
+| `resource_graph_query` | Resource Graph Query | The resources query. <br /> Example: <code>project id, name, type, location, tags | limit 10</code> |
 | `source_type` | Resource Group Sourcetype | The sourcetype to use for this input. |
 | `interval` | Interval | The number of seconds to wait before the Splunk platform runs the command again.
 | `index` | Index | The index in which to store Azure data. |
