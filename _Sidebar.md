@@ -33,6 +33,7 @@
 * [[Configure Azure Compute inputs|Configure-Azure-Compute-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 * [[Configure Azure KQL Log Analytics inputs|Configure-Azure-KQL-Log-Analytics-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 * [[Configure Azure Billing and Consumption inputs|Configure-Azure-Billing-and-Consumption-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
+* [[Configure Azure Reservation Recommendation inputs|Configure-Azure-Reservation-Recommendation-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
 
 ## Reference
 * [[APIs used in the Splunk Add-on for Microsoft Azure]]
