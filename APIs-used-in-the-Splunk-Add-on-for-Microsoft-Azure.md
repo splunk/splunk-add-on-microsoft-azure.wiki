@@ -17,7 +17,7 @@ The following table lists the APIs that the Splunk Add-on for Microsoft Azure us
         <td><a href="https://docs.microsoft.com/graph/api/user-list">https://docs.microsoft.com/graph/api/user-list</a></td>
     </tr>
     <tr>
-        <td>Azure Active Directory Grups</td>
+        <td>Azure Active Directory Groups</td>
         <td>List Groups</td>
         <td><a href="https://docs.microsoft.com/graph/api/group-list">https://docs.microsoft.com/graph/api/group-list</a></td>
     </tr>
@@ -112,5 +112,23 @@ The following table lists the APIs that the Splunk Add-on for Microsoft Azure us
         <td>Azure Resource Graph</td>
         <td>Resources - Resources</td>
         <td><a href="https://docs.microsoft.com/rest/api/azureresourcegraph/resourcegraph(2021-03-01)/resources/resources">https://docs.microsoft.com/rest/api/azureresourcegraph/resourcegraph(2021-03-01)/resources/resources</a></td>
+    </tr>
+    <tr>
+        <td rowspan="3">Azure Topology (auto)</td>
+        <td>Network Watchers - List All</td>
+        <td><a href="https://docs.microsoft.com/rest/api/network-watcher/network-watchers/list-all">https://docs.microsoft.com/rest/api/network-watcher/network-watchers/list-all</a></td>
+    </tr>
+    <tr>
+        <td>Resource Groups - List</td>
+        <td><a href="https://docs.microsoft.com/rest/api/resources/resource-groups/list">https://docs.microsoft.com/rest/api/resources/resource-groups/list</a></td>
+    </tr>
+    <tr>
+        <td>Network Watchers - Get Topology</td>
+        <td><a href="https://docs.microsoft.com/rest/api/network-watcher/network-watchers/get-topology">https://docs.microsoft.com/rest/api/network-watcher/network-watchers/get-topology</a>
+    </tr>
+    <tr>
+        <td>Azure Topology (manual)</td>
+        <td>Network Watchers - Get Topology</td>
+        <td><a href="https://docs.microsoft.com/rest/api/network-watcher/network-watchers/get-topology">https://docs.microsoft.com/rest/api/network-watcher/network-watchers/get-topology</a>
     </tr>
 </table>
