@@ -11,7 +11,7 @@ Azure Active Directory (Azure AD) [user account objects](https://docs.microsoft.
 
 | API | Permissions | 
 | --- | ----------- | 
-| Microsoft Graph | (Application) `User.Read.All` - Read all users' full profiles | 
+| Microsoft Graph | (Application) `User.Read.All` | 
 
 # Configure inputs using Splunk Web
 Configure your inputs using Splunk Web on the Splunk platform instance responsible for collecting data for this add-on, usually a heavy forwarder.
