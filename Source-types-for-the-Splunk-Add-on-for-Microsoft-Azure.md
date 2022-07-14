@@ -1,6 +1,6 @@
 The Splunk Add-on for Microsoft Azure provides the index-time and search-time knowledge for Microsoft Azure data in the following formats:
 
-| Data source | Default source type(s) |
+| Data source | Default sourcetype(s) |
 | ----------- | ----------- |
 | Azure Active Directory Interactive Sign-ins | `azure:aad:signin` |
 | Azure Active Directory Users | `azure:aad:user` |
