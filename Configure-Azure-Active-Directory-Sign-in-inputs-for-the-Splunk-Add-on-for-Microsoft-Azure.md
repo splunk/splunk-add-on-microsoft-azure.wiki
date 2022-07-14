@@ -11,7 +11,7 @@ The [API that the Azure Active Directory Sign-in input uses](https://docs.micros
 
 | API | Permissions | Notes |
 | --- | ----------- | ----- |
-| Microsoft Graph | (Application) `AuditLog.Read.All` and `Directory.Read.All` | An [Azure AD Premium P1 or P2 license is required](https://docs.microsoft.com/en-us/graph/api/resources/signin) to use this input. |
+| Microsoft Graph | (Application) `AuditLog.Read.All` and `Directory.Read.All` | An [Azure AD Premium P1 or P2 license is required](https://docs.microsoft.com/en-us/graph/api/resources/signin) to use this input. <br /><br /> This API has a [known issue](https://docs.microsoft.com/en-us/graph/known-issues#license-check-errors-for-azure-ad-activity-reports) and currently requires consent to both the `AuditLog.Read.All` and `Directory.Read.All` permissions.|
 
 # Configure inputs using Splunk Web
 Configure your inputs using Splunk Web on the Splunk platform instance responsible for collecting data for this add-on, usually a heavy forwarder.
