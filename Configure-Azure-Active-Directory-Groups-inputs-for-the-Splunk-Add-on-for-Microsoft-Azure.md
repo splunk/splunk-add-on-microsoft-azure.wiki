@@ -4,6 +4,15 @@ Before you enable inputs, complete the previous steps in the configuration proce
 
 Configure your inputs on the Splunk platform instance responsible for collecting data for this add-on, usually a heavy forwarder. You can configure inputs using Splunk Web, which is a best practice, or by using the configuration files.
 
+# Data Collected
+Azure Active Directory (Azure AD) [group objects](https://docs.microsoft.com/graph/api/resources/group#properties).
+
+# Required Microsoft API Permissions
+
+| API | Permissions | 
+| --- | ----------- | 
+| Microsoft Graph | (Application) `Group.Read.All` | 
+
 # Configure inputs using Splunk Web
 Configure your inputs using Splunk Web on the Splunk platform instance responsible for collecting data for this add-on, usually a heavy forwarder.
 

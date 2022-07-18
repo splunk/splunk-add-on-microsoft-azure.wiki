@@ -4,6 +4,17 @@ Before you enable inputs, complete the previous steps in the configuration proce
 
 Configure your inputs on the Splunk platform instance responsible for collecting data for this add-on, usually a heavy forwarder. You can configure inputs using Splunk Web, which is a best practice, or by using the configuration files.
 
+# Data Collected
+Azure Active Directory (Azure AD) [signIn objects](https://docs.microsoft.com/graph/api/resources/signin#properties).
+
+> The [API that the Azure Active Directory Sign-in input uses](https://docs.microsoft.com/en-us/graph/api/signin-list) only returns sign-ins that are interactive in nature (where a username/password is passed as part of the auth token) and successful federation sign-ins.  To collect sign-in data like non-interactive sign-ins, service principal sign-ins, managed identity sing-ins, etc., [stream the Azure Active Directory data to an Event Hub](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/tutorial-azure-monitor-stream-logs-to-event-hub).  The [Splunk Add-on for Microsoft Cloud Services](https://splunkbase.splunk.com/app/3110/) or [Splunk Data Manager](https://docs.splunk.com/Documentation/DM/latest/User/About) can be used to retrieve Event Hub data.
+
+# Required Microsoft API Permissions
+
+| API | Permissions | Notes |
+| --- | ----------- | ----- |
+| Microsoft Graph | (Application) `AuditLog.Read.All` and `Directory.Read.All` | An [Azure AD Premium P1 or P2 license is required](https://docs.microsoft.com/en-us/graph/api/resources/signin) to use this input. <br /><br /> This API has a [known issue](https://docs.microsoft.com/en-us/graph/known-issues#license-check-errors-for-azure-ad-activity-reports) and currently requires consent to both the `AuditLog.Read.All` and `Directory.Read.All` permissions.|
+
 # Configure inputs using Splunk Web
 Configure your inputs using Splunk Web on the Splunk platform instance responsible for collecting data for this add-on, usually a heavy forwarder.
 
@@ -32,9 +43,6 @@ tenant_id = <value>
 3. Save and restart the Splunk platform.
 
 > Verify that the value listed for `azure_app_account` matches the account entry in `ta_ms_aad_account.conf`.
-
-### Sign-in Data Collected
-The [API that the Azure Active Directory Sign-in input uses](https://docs.microsoft.com/en-us/graph/api/signin-list) only returns sign-ins that are interactive in nature (where a username/password is passed as part of the auth token) and successful federation sign-ins.  To collect sign-in data like non-interactive sign-ins, service principal sign-ins, managed identity sing-ins, etc., [stream the Azure Active Directory data to an Event Hub](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/tutorial-azure-monitor-stream-logs-to-event-hub).  The [Splunk Add-on for Microsoft Cloud Services](https://splunkbase.splunk.com/app/3110/) or [Splunk Data Manager](https://docs.splunk.com/Documentation/DM/latest/User/About) can be used to retrieve Event Hub data.
 
 ### Input Parameters
 Each attribute in the following table corresponds to a field in Splunk Web.

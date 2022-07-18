@@ -32,3 +32,4 @@
 
 ## Reference
 * [[APIs used in the Splunk Add-on for Microsoft Azure]]
+* [[Source types for the Splunk Add-on for Microsoft Azure]]
