@@ -5,7 +5,9 @@ Before you enable inputs, complete the previous steps in the configuration proce
 Configure your inputs on the Splunk platform instance responsible for collecting data for this add-on, usually a heavy forwarder. You can configure inputs using Splunk Web, which is a best practice, or by using the configuration files.
 
 # Data Collected
-Azure Active Directory (Azure AD) [audit log](https://docs.microsoft.com/graph/api/resources/directory).  Azure Active Directory audit logs include changes within Azure Active Directory including users, groups, apps, devices, password management (self-service password reset), privileged identity management (PIM), etc.
+Azure Active Directory (Azure AD) [audit log](https://docs.microsoft.com/graph/api/resources/directory#properties).
+
+The Azure Active Directory audit log includes changes within Azure Active Directory including users, groups, apps, devices, password management (self-service password reset), privileged identity management (PIM), etc.
 
 # Required Microsoft API Permissions
 
