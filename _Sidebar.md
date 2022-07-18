@@ -3,6 +3,7 @@
 <summary>Installation</summary>
 
 * [[Install the Splunk Add-on for Microsoft Azure]]
+* [[Configure Permissions for an Azure AD App Registration]]
 * [[Upgrade the Splunk Add-on for Microsoft Azure]]
 
 </details>
