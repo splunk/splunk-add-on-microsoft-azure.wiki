@@ -1,4 +1,4 @@
-After an Azure AD App registration has been created, it must be given appropriate permissions to access Azure resources.  Some inputs will require granting permissions to specific APIs. Other inputs will require adding the Azure AD App registration to specific Identity and Access Management (IAM) roles.
+After an Azure AD App registration has been created, it must be given appropriate permissions to access Azure resources.  Some inputs will require [granting permissions to specific APIs](#Add-permissions-to-access-an-API). Other inputs will require adding the Azure AD App registration to specific Identity and Access Management (IAM) roles.
 
 > Refer to the [Azure/O365 Splunk Add-on Required Permissions matrix](http://bit.ly/Splunk_Azure_Permissions) for complete details on required API and role permissions.
 
