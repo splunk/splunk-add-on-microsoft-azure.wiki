@@ -1,8 +1,10 @@
-After an Azure AD App registration has been created, it must be given appropriate permissions to access Azure resources.  Some inputs will require [granting permissions to specific APIs](#Add-permissions-to-access-an-API). Other inputs will require adding the Azure AD App registration to specific Identity and Access Management (IAM) roles.
-
-> Refer to the [Azure/O365 Splunk Add-on Required Permissions matrix](http://bit.ly/Splunk_Azure_Permissions) for complete details on required API and role permissions.
+After an Azure AD App registration has been created, it must be given appropriate permissions to access Azure resources.  Some inputs will require [granting permissions to specific APIs](#Add-permissions-to-access-an-API). Other inputs will require [adding the Azure AD App registration to specific Identity and Access Management (IAM) roles](#Add-an-Azure-AD-App-Registration-to-an-IAM-Role).
 
 # Add permissions to access an API
+
+Execute the following steps for the inputs in the add-on that require specific API permissions.
+
+> Refer to the [Azure/O365 Splunk Add-on Required Permissions matrix](http://bit.ly/Splunk_Azure_Permissions) for complete details on required API and role permissions.
 
 1. Login to the [Azure Portal](https://portal.azure.com/)
 
@@ -54,3 +56,9 @@ Some API permissions require an Azure administrator to consent to the requested 
 2. After granting permissions, the **Status** column should say "Granted for <your tenant".
 
 [[images/Azure AD app consent granted.jpg|width=800px]]
+
+# Add an Azure AD App Registration to an IAM Role
+
+Execute the following steps for the inputs in the add-on that require specific IAM roles.
+
+> Refer to the [Azure/O365 Splunk Add-on Required Permissions matrix](http://bit.ly/Splunk_Azure_Permissions) for complete details on required API and role permissions.
