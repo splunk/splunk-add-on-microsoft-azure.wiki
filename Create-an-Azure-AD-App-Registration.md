@@ -39,3 +39,6 @@ In order to consume data from Microsoft Azure, some sort of authentication needs
 > Note: the `Secret ID` is not used.
 
 [[images/Azure AD secret value.png|width=500px]]
+
+# Next Steps
+* [[Configure Permissions for an Azure AD App Registration]]
