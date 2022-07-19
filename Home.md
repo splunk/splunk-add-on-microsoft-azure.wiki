@@ -39,3 +39,6 @@ This add-on contains the following alert actions:
 Note:
 
     Version 3.0.0 and later of the Microsoft Azure Add-on for Splunk is compatible only with Splunk Enterprise version 8.0.0 and above.
+
+# Privacy
+Use of this add-on is permitted subject to your obligations, including data privacy obligations, under your agreement with Splunk and [Splunk's Privacy Policy](https://www.splunk.com/en_us/legal/privacy/privacy-policy.html).
