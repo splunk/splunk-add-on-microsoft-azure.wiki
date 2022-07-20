@@ -30,3 +30,6 @@ password = <value>
 | `account_stanza_name` | Name | Enter a friendly name for your Azure app account |
 | `username` | Client ID | Use the Client ID that Azure AD automatically assigned to your integration application |
 | `password` | Client Secret | Enter the password for Client ID |
+
+# Next Step
+* Configure the desired inputs.  Refer to the menu on this Wiki for input-specific configuration options.
