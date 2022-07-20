@@ -40,5 +40,5 @@ In order to consume data from Microsoft Azure, some sort of authentication needs
 
 [[images/Azure AD secret value.png|width=500px]]
 
-# Next Steps
+# Next Step
 * [[Configure Permissions for an Azure AD App Registration]]
