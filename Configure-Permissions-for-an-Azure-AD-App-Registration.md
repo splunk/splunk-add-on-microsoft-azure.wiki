@@ -92,3 +92,6 @@ Execute the following steps for the inputs in the add-on that require specific I
 [[images/Azure Subscription IAM Role Assignments.jpg|width=500px]]
 
 9. Repeat the above steps for each necessary role.
+
+# Next Step
+[[Connect to your Azure Account with Splunk Add-on for Microsoft Azure]]
