@@ -32,3 +32,6 @@ This table describes the compatibility of this add-on with Splunk distributed de
 |Search Head Clusters|Yes|Disable add-on visibility on search heads.<br />You can install this add-on on a search head cluster for all search-time functionality, but configure inputs on forwarders to avoid duplicate data collection.<br />Before you install this add-on to a cluster, make the following changes to the add-on package, remove the inputs.conf file.|
 |Indexer Clusters|Yes|Before you install this add-on to a cluster, make the following changes to the add-on package, remove the inputs.conf file.|
 |Deployment Server|No|Supported for deploying unconfigured add-on only. Using a deployment server to deploy the configured add-on to multiple forwarders acting as data collectors causes duplication of data.|
+
+# Next Step
+* [[Create an Azure AD App Registration]]
