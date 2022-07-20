@@ -1,11 +1,8 @@
 ## [[Home]]
-<details>
-<summary>Installation</summary>
 
+## Installation
 * [[Install the Splunk Add-on for Microsoft Azure]]
 * [[Upgrade the Splunk Add-on for Microsoft Azure]]
-
-</details>
 
 ## Configuration
 * [[Create an Azure AD App Registration]]
