@@ -15,7 +15,7 @@ Refer to the side menu for configuration details.
 # Azure Active Directory Input Notes
 
 ## Throttling Guidance
-The Azure Active Directory Sign-in and Audit inputs in this add-on utilize [Azure AD activity reports available in the Microsoft Graph API](https://docs.microsoft.com/en-us/graph/api/resources/azure-ad-auditlog-overview).  Microsoft Graph imposes [service-specific limits](https://docs.microsoft.com/en-us/graph/throttling) to prevent the overuse of resources.  These limits affect the scalability and throughput of the Azure Active Directory Sign-in and Audit inputs in this add-on.  Refer to the [identity and access reports service limits](https://docs.microsoft.com/en-us/graph/throttling#identity-and-access-reports-service-limits) for specific imposed limits.
+The Azure Active Directory Sign-in and Audit inputs in this add-on utilize [Azure AD activity reports available in the Microsoft Graph API](https://docs.microsoft.com/graph/api/resources/azure-ad-auditlog-overview).  Microsoft Graph imposes [service-specific limits](https://docs.microsoft.com/graph/throttling) to prevent the overuse of resources.  These limits affect the scalability and throughput of the Azure Active Directory Sign-in and Audit inputs in this add-on.  Refer to the [identity and access reports service limits](https://docs.microsoft.com/graph/throttling-limits#identity-and-access-reports-service-limits) for specific imposed limits.
 
 ## Identifying Throttling in your Splunk Environment
 When throttling happens, an HTTP response code 429 is returned.  Run the following search to determine if throttling is impacting your data ingestion:
