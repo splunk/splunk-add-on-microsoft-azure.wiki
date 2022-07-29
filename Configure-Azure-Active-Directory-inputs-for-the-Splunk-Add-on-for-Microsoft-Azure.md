@@ -26,6 +26,6 @@ When throttling happens, an HTTP response code 429 is returned.  Run the followi
 When a request is made to Microsoft Graph, only the first 1,000 records are returned.  If there are more than 1,000 records available, a continuation token is returned along with the data.  In this scenario, Splunk will index the 1,000 records returned and then follow the continuation token to retrieve the next 1,000 records.  Each 1,000 record request counts toward the throttling limits.
 
 ## Recommendation
-To overcome throttling and collect non-interactive sign-in data, send Azure Active Directory Sign-in and Audit data to an Event Hub.  The [Splunk Add-on for Microsoft Cloud Services](https://splunkbase.splunk.com/app/3110/) can be utilized to collect Event Hub data.
+To overcome throttling and collect non-interactive sign-in data, send Azure Active Directory Sign-in and Audit data to an Event Hub.  The [Splunk Add-on for Microsoft Cloud Services](https://splunkbase.splunk.com/app/3110/) can be utilized to collect Event Hub data.  For Splunk Cloud environments, [Splunk Data Manager](https://docs.splunk.com/Documentation/DM/latest/User/About) can be used to retrieve Azure Active Directory Sign-in and Audit data.
 
 ---
