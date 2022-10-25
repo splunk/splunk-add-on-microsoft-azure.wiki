@@ -1,12 +1,5 @@
 # Splunk Add-on for Microsoft Azure
 
-***
-
-**BREAKING CHANGE**: version 4.0.x removed the deprecated event hub input. Use the [Splunk Add-on for Microsoft Cloud Services](https://splunkbase.splunk.com/app/3110/) to collect event hub data. Refer to the [CHANGELOG](https://github.com/splunk/splunk-add-on-microsoft-azure/blob/main/CHANGELOG.md) for more detail.
-
-***
-
-
 The Splunk Add-on for Microsoft Azure collects data from Microsoft Azure including the following:
 
 * [[Azure Active Directory Data|Configure-Azure-Active-Directory-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
