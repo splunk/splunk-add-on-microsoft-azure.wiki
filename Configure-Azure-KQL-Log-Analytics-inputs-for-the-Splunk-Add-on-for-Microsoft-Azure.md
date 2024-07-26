@@ -1,3 +1,8 @@
+> [!WARNING]  
+> ## This functionality has moved to the [Splunk Add-on for Microsoft Cloud Services](https://splunkbase.splunk.com/app/3110).
+
+
+
 Before you enable inputs, complete the previous steps in the configuration process:
 * [Create an Azure AD App Registration](Create-an-Azure-AD-App-Registration)
 * [Connect to your Azure Account with Splunk Add-on for Microsoft Azure](Connect-to-your-Azure-Account-with-Splunk-Add-on-for-Microsoft-Azure)
