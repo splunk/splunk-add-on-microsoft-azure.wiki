@@ -1,3 +1,6 @@
+> [!NOTE]  
+> ### Azure Active Directory has been [renamed to Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/new-name).
+
 # Azure Active Directory Inputs
 The Splunk Add-on for Microsoft Azure includes the following Azure Active Directory inputs:
 
