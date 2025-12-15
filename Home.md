@@ -1,5 +1,8 @@
 # Splunk Add-on for Microsoft Azure
 
+> [!IMPORTANT]
+> The inputs in this add-on have migrated to other Splunk-supported add-ons. [More information can be found here.](https://splunk.github.io/splunk-add-on-for-microsoft-cloud-services/Migrationguide/)
+
 The Splunk Add-on for Microsoft Azure collects data from Microsoft Azure including the following:
 
 * [[Microsoft Entra ID (formerly Azure Active Directory) Data|Configure-Azure-Active-Directory-inputs-for-the-Splunk-Add-on-for-Microsoft-Azure]]
